@@ -57,31 +57,27 @@ Real-Time-ASL-Recognition/
 ├── run_web_ui.bat      # One-click Windows launcher (Web UI)
 └── requirements.txt    # Project dependencies
 
-🚀 Quick Start
+## 🚀 Quick Start
 
-1️⃣ Install Dependencies
-
-Bash
+### 1️⃣ Install Dependencies
+```bash
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+```
 
-2️⃣ Run Real-Time Webcam App
-
-Bash
+### 2️⃣ Run Real-Time Webcam App
+```bash
 python src/realtime_app.py
 # Or double-click run_camera.bat on Windows
+```
+**🎮 Webcam Shortcuts:**
+- `M` — Switch Mode (`ALL` / `LETTERS` / `NUMBERS`)
+- `C` — Capture current sign into sentence
+- `Space` — Add space | `B` — Backspace | `R` — Reset sentence | `Q` — Quit
 
-🎮 Webcam Shortcuts:
-
-M — Switch Mode (ALL / LETTERS / NUMBERS)
-
-C — Capture current sign into sentence
-
-Space — Add space | B — Backspace | R — Reset sentence | Q — Quit
-
-3️⃣ Run Gradio Web Interface
-
-Bash
+### 3️⃣ Run Gradio Web Interface
+```bash
 python app_ui.py
 # Or double-click run_web_ui.bat on Windows
+```
