@@ -56,6 +56,7 @@ Real-Time-ASL-Recognition/
 ├── run_camera.bat      # One-click Windows launcher (Webcam App)
 ├── run_web_ui.bat      # One-click Windows launcher (Web UI)
 └── requirements.txt    # Project dependencies
+```
 
 ## 🚀 Quick Start
 
